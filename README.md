@@ -149,6 +149,10 @@ My long-term ambition is to specialize in **AI Security**, combining artificial 
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=M-JAHANARA&repo=music_player&theme=transparent&hide_border=true&title_color=FF4545&text_color=C9D1D9&icon_color=FF4545" />
 </a>
 
+<a href="https://github.com/M-JAHANARA/Square_game">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=M-JAHANARA&repo=Square_game&theme=transparent&hide_border=true&title_color=FF4545&text_color=C9D1D9&icon_color=FF4545" />
+</a>
+
 <a href="MJAOfflineMessenger">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=M-JAHANARA&repo=MJAOfflineMessenger&theme=transparent&hide_border=true&title_color=FF4545&text_color=C9D1D9&icon_color=FF4545" />
 </a>
@@ -165,6 +169,7 @@ My long-term ambition is to specialize in **AI Security**, combining artificial 
 |:---|:---|:---|
 | [MJAOfflineMessenger](https://github.com/M-JAHANARA/MJAOfflineMessenger) | Kotlin | A Offline Messenger, With out Internet. |
 | [Nebula Strike](https://github.com/M-JAHANARA/Nebula_Strike) | Python, Tkinter | A 2D space shooter game. |
+| [Square_game](https://github.com/M-JAHANARA/Square_game) | Python, Pygame | Vertical Climbing Arcade. |
 | [WEB](https://github.com/M-JAHANARA/WEB) | Html, Css, Js, php, Bootstrap, Django| Learn WebDev(Full Stack). |
 | [Music Player](https://github.com/M-JAHANARA/music_player) | Kotlin | An Android music player project. |
 
