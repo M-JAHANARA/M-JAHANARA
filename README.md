@@ -20,7 +20,7 @@
 ```python
 class Developer:
     def __init__(self):
-        self.name = "Mohammad Amin Jahan Ara"
+        self.name = "M.JAHANARA"
         self.username = "M.JAHANARA"
         self.role = "Software Developer"
         self.interests = [
