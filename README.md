@@ -161,14 +161,14 @@ My long-term ambition is to specialize in **AI Security**, combining artificial 
 
 ### Repository Directory
 
-| Repository | Technology | Description |
-|:---|:---|:---|
-| [MJAOfflineMessenger(private)](https://github.com/M-JAHANARA/MJAOfflineMessenger) | Kotlin | A Offline Messenger, With out Internet. |
-| [Nebula Strike](https://github.com/M-JAHANARA/Nebula_Strike) | Python, Tkinter | A 2D space shooter game. |
-| [MJAOS(private)](https://github.com/M-JAHANARA/MJAOS) | One UI 3.1, Android 11, Java, Kotlin, C/C++, Linux Kernel | An extended & customized Samsung One UI exoerience, featuring a redesigned interface, System-level modifications, custom applications, enhanced camera capabilities, and hardware optimization. |
-| [Square_game](https://github.com/M-JAHANARA/Square_game) | Python, Pygame | Vertical Climbing Arcade. |
-| [WEB](https://github.com/M-JAHANARA/WEB) | Html, Css, Js, php, Bootstrap, Django| Learn WebDev(Full Stack). |
-| [Music Player](https://github.com/M-JAHANARA/music_player) | Kotlin | An Android music player project. |
+| Repository | Status | Technology | Description |
+|:---|:---|:---|:---|
+| [MJAOfflineMessenger](https://github.com/M-JAHANARA/MJAOfflineMessenger) | Private | Kotlin | A Offline Messenger, With out Internet. |
+| [Nebula Strike](https://github.com/M-JAHANARA/Nebula_Strike) | Public | Python, Tkinter | A 2D space shooter game. |
+| [MJAOS](https://github.com/M-JAHANARA/MJAOS) | Private | One UI 3.1, Android 11, Java, Kotlin, C/C++, Linux Kernel | An extended & customized Samsung One UI exoerience, featuring a redesigned interface, System-level modifications, custom applications, enhanced camera capabilities, and hardware optimization. |
+| [Square_game](https://github.com/M-JAHANARA/Square_game) | Public | Python, Pygame | Vertical Climbing Arcade. |
+| [WEB](https://github.com/M-JAHANARA/WEB) | Public | Html, Css, Js, php, Bootstrap, Django| Learn WebDev(Full Stack). |
+| [Music Player](https://github.com/M-JAHANARA/music_player) | Public | Kotlin | An Android music player project. |
 
 ---
 
