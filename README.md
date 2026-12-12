@@ -168,7 +168,7 @@ My long-term ambition is to specialize in **AI Security**, combining artificial 
 | [MJAOS](https://github.com/M-JAHANARA/MJAOS) | Private | One UI 3.1, Android 11, Java, Kotlin, C/C++, Linux Kernel | An extended & customized Samsung One UI exoerience, featuring a redesigned interface, System-level modifications, custom applications, enhanced camera capabilities, and hardware optimization. |
 | [Square_game](https://github.com/M-JAHANARA/Square_game) | Public | Python, Pygame | Vertical Climbing Arcade. |
 | [WEB](https://github.com/M-JAHANARA/WEB) | Public | Html, Css, Js, php, Bootstrap, Django| Learn WebDev(Full Stack). |
-| [Music Player](https://github.com/M-JAHANARA/Jahan-Music) | Public | Kotlin | An Android music player project. |
+| [Jahan Music](https://github.com/M-JAHANARA/Jahan-Music) | Public | Kotlin | An Android music player project. |
 
 ---
 
