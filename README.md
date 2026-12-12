@@ -145,11 +145,9 @@ My long-term ambition is to specialize in **AI Security**, combining artificial 
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=M-JAHANARA&repo=Nebula_Strike&theme=transparent&hide_border=true&title_color=FF4545&text_color=C9D1D9&icon_color=FF4545" />
 </a>
 
-<!--
 <a href="https://github.com/M-JAHANARA/Jahan-Music">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=M-JAHANARA&repo=Jahan-Music&theme=transparent&hide_border=true&title_color=FF4545&text_color=C9D1D9&icon_color=FF4545" />
 </a>
--->
 
 <a href="https://github.com/M-JAHANARA/Square_game">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=M-JAHANARA&repo=Square_game&theme=transparent&hide_border=true&title_color=FF4545&text_color=C9D1D9&icon_color=FF4545" />
@@ -170,9 +168,7 @@ My long-term ambition is to specialize in **AI Security**, combining artificial 
 | [MJAOS](https://github.com/M-JAHANARA/MJAOS) | Private | One UI 3.1, Android 11, Java, Kotlin, C/C++, Linux Kernel | An extended & customized Samsung One UI exoerience, featuring a redesigned interface, System-level modifications, custom applications, enhanced camera capabilities, and hardware optimization. |
 | [Square_game](https://github.com/M-JAHANARA/Square_game) | Public | Python, Pygame | Vertical Climbing Arcade. |
 | [WEB](https://github.com/M-JAHANARA/WEB) | Public | Html, Css, Js, php, Bootstrap, Django| Learn WebDev(Full Stack). |
-<!--
 | [Music Player](https://github.com/M-JAHANARA/Jahan-Music) | Public | Kotlin | An Android music player project. |
--->
 
 ---
 
