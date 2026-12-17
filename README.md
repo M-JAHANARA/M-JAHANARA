@@ -13,7 +13,7 @@
 
 ## 01 / ENGINEERING PROFILE
 
-Hello, I'm **Mohammad Amin Jahan Ara**, a software developer focused on mobile application development, Android technologies, and software engineering.
+Hello, I'm **M.JAHANARA**, a software developer focused on mobile application development, Android technologies, and software engineering.
 
 My approach to development is based on understanding how systems work, designing practical solutions, and building software through continuous experimentation and technical improvement.
 
