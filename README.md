@@ -156,7 +156,7 @@ These are future development objectives that I intend to pursue through structur
 
 <img
   width="49%"
-  src="https://github-readme-stats.vercel.app/api?username=M-JAHANARA&show_icons=true&hide_border=true&theme=transparent&title_color=C65A5A&icon_color=C65A5A&text_color=C9D1D9"
+  src="https://github-readme-stats.vercel.app/api?username=M-JAHANARA&show_icons=true&hide_border=true&theme=transparent&title_color=C65A5A&icon_color=C65A5A&text_color=C9D1D9&cache_seconds=21600"
   alt="GitHub Statistics"
 />
 
