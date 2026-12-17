@@ -154,7 +154,11 @@ These are future development objectives that I intend to pursue through structur
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=M-JAHANARA&show_icons=true&hide_border=true&theme=transparent&title_color=C65A5A&icon_color=C65A5A&text_color=C9D1D9&include_all_commits=true" />
+<img
+  width="49%"
+  src="https://github-readme-stats.vercel.app/api?username=M-JAHANARA&show_icons=true&hide_border=true&theme=transparent&title_color=C65A5A&icon_color=C65A5A&text_color=C9D1D9"
+  alt="GitHub Statistics"
+/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-JAHANARA&layout=compact&hide_border=true&theme=transparent&title_color=C65A5A&text_color=C9D1D9" />
 
