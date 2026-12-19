@@ -2,20 +2,15 @@
 
 <div align="center">
 
-<a href="https://m-jahanara.github.io/">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:350000,100:800000&height=230&section=header&text=M-JAHANARA&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20ANDROID%20DEVELOPMENT&descSize=14&descAlignY=60&animation=fadeIn">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:350000,100:800000&height=230&section=header&text=M-JAHANARA&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20ANDROID%20DEVELOPMENT&descSize=14&descAlignY=60&animation=fadeIn" alt="M-JAHANARA Software Developer">
-</picture>
-</a>
+<a href="https://m-jahanara.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"><img src="./assets/header-light.svg" alt="M-JAHANARA — Software Developer" width="100%"></picture></a>
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3500&pause=1200&color=C65A5A&center=true&vCenter=true&width=700&lines=Mobile+Application+Development;Android+%7C+Kotlin+%7C+Java;Software+Engineering;Exploring+Custom+ROM+Development;Future+Focus%3A+Android+Kernel+Engineering" alt="Development Focus">
-
-<br><br>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3500&pause=1200&color=C65A5A&center=true&vCenter=true&width=700&lines=Mobile+Application+Development;Android+%7C+Kotlin+%7C+Java;Software+Engineering;Exploring+Custom+ROM+Development;Future+Focus%3A+Android+Kernel+Engineering" alt="Development focus">
 
 </div>
+
+<br>
 
 <p align="center">
   <b>Software Developer · Mobile Application Engineering</b><br>
@@ -24,16 +19,11 @@
 
 <br>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-about-dark.svg"><img src="./assets/title-about-light.svg" alt="01 Engineering Profile" width="100%"></picture>
+
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:350000,100:800000&height=3">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg"><img src="./assets/terminal-light.svg" alt="Developer terminal profile" width="100%"></picture>
 </div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:151515,100:260000&height=48&text=01%20%2F%20ENGINEERING%20PROFILE&fontSize=19&fontColor=ffffff&fontAlign=5">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:eeeeee,100:e5dada&height=48&text=01%20%2F%20ENGINEERING%20PROFILE&fontSize=19&fontColor=500000&fontAlign=5" alt="01 Engineering Profile">
-</picture>
-
-<br>
 
 Hello, I'm **M.JAHANARA**, a software developer focused on mobile application development, Android technologies, and software engineering.
 
@@ -52,16 +42,7 @@ I am particularly interested in the Android ecosystem, from application-level de
 
 <br>
 
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:350000,100:800000&height=2">
-</div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:151515,100:260000&height=48&text=02%20%2F%20CURRENT%20DEVELOPMENT&fontSize=19&fontColor=ffffff&fontAlign=5">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:eeeeee,100:e5dada&height=48&text=02%20%2F%20CURRENT%20DEVELOPMENT&fontSize=19&fontColor=500000&fontAlign=5" alt="02 Current Development">
-</picture>
-
-<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-current-dark.svg"><img src="./assets/title-current-light.svg" alt="02 Current Development" width="100%"></picture>
 
 My current development activities are primarily focused on building mobile applications and improving my understanding of the Android development ecosystem.
 
@@ -83,21 +64,15 @@ My current development activities are primarily focused on building mobile appli
 
 <br>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-stack-dark.svg"><img src="./assets/title-stack-light.svg" alt="03 Technology Stack" width="100%"></picture>
+
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:350000,100:800000&height=2">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img src="./assets/stack-light.svg" alt="Technology stack overview" width="100%"></picture>
 </div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:151515,100:260000&height=48&text=03%20%2F%20TECHNOLOGY%20STACK&fontSize=19&fontColor=ffffff&fontAlign=5">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:eeeeee,100:e5dada&height=48&text=03%20%2F%20TECHNOLOGY%20STACK&fontSize=19&fontColor=500000&fontAlign=5" alt="03 Technology Stack">
-</picture>
-
-<br>
 
 ### Programming Languages
 
-<div align="center">
-
+<p>
 <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -105,64 +80,46 @@ My current development activities are primarily focused on building mobile appli
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-
-</div>
+</p>
 
 ### Android Development
 
-<div align="center">
-
+<p>
 <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black" />
 <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black" />
-
-</div>
+</p>
 
 ### Web Technologies
 
-<div align="center">
-
+<p>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-
-</div>
+</p>
 
 ### Tools & Development Environment
 
-<div align="center">
-
+<p>
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-
-</div>
+</p>
 
 ### Databases & Libraries
 
-<div align="center">
-
+<p>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/Tkinter-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-
-</div>
-
-<br>
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:350000,100:800000&height=2">
-</div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:151515,100:260000&height=48&text=04%20%2F%20FEATURED%20PROJECTS&fontSize=19&fontColor=ffffff&fontAlign=5">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:eeeeee,100:e5dada&height=48&text=04%20%2F%20FEATURED%20PROJECTS&fontSize=19&fontColor=500000&fontAlign=5" alt="04 Featured Projects">
-</picture>
+</p>
 
 <br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-projects-dark.svg"><img src="./assets/title-projects-light.svg" alt="04 Featured Projects" width="100%"></picture>
 
 My current public projects focus on software development, mobile applications, and web technologies.
 
@@ -187,16 +144,7 @@ My current public projects focus on software development, mobile applications, a
 
 <br>
 
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:350000,100:800000&height=2">
-</div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:151515,100:260000&height=48&text=05%20%2F%20ANDROID%20PLATFORM%20ENGINEERING&fontSize=18&fontColor=ffffff&fontAlign=5">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:eeeeee,100:e5dada&height=48&text=05%20%2F%20ANDROID%20PLATFORM%20ENGINEERING&fontSize=18&fontColor=500000&fontAlign=5" alt="05 Android Platform Engineering">
-</picture>
-
-<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-platform-dark.svg"><img src="./assets/title-platform-light.svg" alt="05 Android Platform Engineering" width="100%"></picture>
 
 An important long-term direction in my development journey is moving beyond application development toward understanding and modifying the Android platform itself.
 
@@ -218,16 +166,7 @@ These are future development objectives that I intend to pursue through structur
 
 <br>
 
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:350000,100:800000&height=2">
-</div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:151515,100:260000&height=48&text=06%20%2F%20GITHUB%20STATISTICS&fontSize=19&fontColor=ffffff&fontAlign=5">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:eeeeee,100:e5dada&height=48&text=06%20%2F%20GITHUB%20STATISTICS&fontSize=19&fontColor=500000&fontAlign=5" alt="06 GitHub Statistics">
-</picture>
-
-<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-stats-dark.svg"><img src="./assets/title-stats-light.svg" alt="06 GitHub Statistics" width="100%"></picture>
 
 <div align="center">
 
@@ -237,26 +176,17 @@ These are future development objectives that I intend to pursue through structur
  alt="GitHub Statistics"
 />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-JAHANARA&layout=compact&hide_border=true&theme=transparent&title_color=C65A5A&text_color=C9D1D9" alt="Top Languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-JAHANARA&layout=compact&hide_border=true&theme=transparent&title_color=C65A5A&text_color=C9D1D9" />
 
 <br><br>
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=M-JAHANARA&theme=transparent&hide_border=true&ring=C65A5A&fire=C65A5A&currStreakLabel=C65A5A" alt="GitHub Streak" />
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=M-JAHANARA&theme=transparent&hide_border=true&ring=C65A5A&fire=C65A5A&currStreakLabel=C65A5A" />
 
 </div>
 
 <br>
 
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:350000,100:800000&height=2">
-</div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:151515,100:260000&height=48&text=07%20%2F%20DEVELOPMENT%20ROADMAP&fontSize=19&fontColor=ffffff&fontAlign=5">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:eeeeee,100:e5dada&height=48&text=07%20%2F%20DEVELOPMENT%20ROADMAP&fontSize=19&fontColor=500000&fontAlign=5" alt="07 Development Roadmap">
-</picture>
-
-<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-roadmap-dark.svg"><img src="./assets/title-roadmap-light.svg" alt="07 Development Roadmap" width="100%"></picture>
 
 My long-term roadmap focuses on mobile software engineering and low-level Android development.
 
@@ -271,26 +201,12 @@ My long-term roadmap focuses on mobile software engineering and low-level Androi
 
 <br>
 
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:350000,100:800000&height=2">
-</div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:151515,100:260000&height=48&text=08%20%2F%20CONTACT%20%26%20LINKS&fontSize=19&fontColor=ffffff&fontAlign=5">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:eeeeee,100:e5dada&height=48&text=08%20%2F%20CONTACT%20%26%20LINKS&fontSize=19&fontColor=500000&fontAlign=5" alt="08 Contact and Links">
-</picture>
-
-<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/title-connect-dark.svg"><img src="./assets/title-connect-light.svg" alt="08 Contact and Links" width="100%"></picture>
 
 <div align="center">
 
-<a href="https://github.com/M-JAHANARA">
-<img src="https://img.shields.io/badge/GitHub-M--JAHANARA-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://m-jahanara.github.io/">
-<img src="https://img.shields.io/badge/Personal_Website-Visit-800000?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
+<a href="https://github.com/M-JAHANARA"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg"><img src="./assets/btn-github-light.svg" alt="GitHub: M-JAHANARA" height="40"></picture></a>
+<a href="https://m-jahanara.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg"><img src="./assets/btn-portfolio-light.svg" alt="Personal Website" height="40"></picture></a>
 
 <br><br>
 
@@ -298,6 +214,6 @@ My long-term roadmap focuses on mobile software engineering and low-level Androi
 
 <br><br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:800000,50:350000,100:050505&height=140&section=footer" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg"><img src="./assets/footer-light.svg" alt="M-JAHANARA — Software Development and Android Engineering" width="100%"></picture>
 
 </div>

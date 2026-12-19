@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="170" viewBox="0 0 1400 170">
+<rect width="1400" height="170" rx="12" fill="#f1eff1"/>
+<text x="700" y="48" text-anchor="middle" font-family="Arial" font-size="17" letter-spacing="4" fill="#8c303b">TECHNOLOGIES &amp; TOOLS</text>
+<text x="700" y="100" text-anchor="middle" font-family="Arial" font-size="27" font-weight="600" fill="#28232a">Kotlin  ·  Java  ·  Python  ·  C/C++  ·  JavaScript  ·  PHP</text>
+<text x="700" y="137" text-anchor="middle" font-family="Arial" font-size="19" fill="#28232a" opacity=".8">Android  ·  HTML  ·  CSS  ·  Bootstrap  ·  Linux  ·  Git  ·  MySQL  ·  SQLite</text>
+</svg>
