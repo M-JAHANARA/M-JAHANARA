@@ -1,23 +1,51 @@
-
 # M-JAHANARA | Software Developer
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:350000,100:800000&height=220&section=header&text=M-JAHANARA&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20ANDROID%20DEVELOPMENT&descSize=14&descAlignY=60&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,45:350000,100:800000&height=230&section=header&text=M-JAHANARA&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%2F%20ANDROID%20DEVELOPMENT&descSize=13&descAlignY=60&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3500&pause=1200&color=C65A5A&center=true&vCenter=true&width=700&lines=Mobile+Application+Development;Android+%7C+Kotlin+%7C+Java;Software+Engineering;Exploring+Custom+ROM+Development;Future+Focus%3A+Android+Kernel+Engineering" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3500&pause=1000&color=C65A5A&center=true&vCenter=true&width=700&lines=Mobile+Application+Development;Android+%7C+Kotlin+%7C+Java;Software+Engineering;Building+Practical+Software+Solutions;Exploring+Android+Platform+Engineering" alt="Typing SVG" />
 
 </div>
+
+<br>
+
+<div align="center">
+
+**Software Developer · Mobile Application Engineering**
+
+I build software, explore system architecture, and turn technical ideas into practical implementations.
+
+</div>
+
+<br>
 
 ---
 
 ## 01 / ENGINEERING PROFILE
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:171717,100:260909&height=3&section=header" />
+
+</div>
 
 Hello, I'm **M.JAHANARA**, a software developer focused on mobile application development, Android technologies, and software engineering.
 
 My approach to development is based on understanding how systems work, designing practical solutions, and building software through continuous experimentation and technical improvement.
 
 I am particularly interested in the Android ecosystem, from application-level development to the underlying architecture of mobile operating systems.
+
+### `whoami`
+
+```text
+Name       : M.JAHANARA
+Role       : Software Developer
+Focus      : Mobile Application Development
+Ecosystem  : Android / Linux / Software Engineering
+Languages  : Kotlin / Java / Python / C / C++
+Interests  : System Architecture / Platform Engineering
+```
 
 ### Areas of Interest
 
@@ -28,13 +56,15 @@ I am particularly interested in the Android ecosystem, from application-level de
 - Android Platform Development
 - Custom ROM and Kernel Development
 
+<br>
+
 ---
 
 ## 02 / CURRENT DEVELOPMENT
 
 My current development activities are primarily focused on building mobile applications and improving my understanding of the Android development ecosystem.
 
-| Area | Focus |
+| Engineering Area | Current Focus |
 | :--- | :--- |
 | Android Development | Native application development |
 | Programming | Kotlin, Java, Python |
@@ -50,13 +80,18 @@ My current development activities are primarily focused on building mobile appli
 - Improve architecture, performance and reliability.
 - Document and maintain development projects.
 
+<br>
+
 ---
 
-## 03 / TECHNOLOGY STACK
+## 03 / TECHNOLOGY & TOOLKIT
+
+Technologies and tools used across my development projects and learning activities.
 
 ### Programming Languages
 
-<p>
+<div align="center">
+
 <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -64,48 +99,60 @@ My current development activities are primarily focused on building mobile appli
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-</p>
+
+</div>
 
 ### Android Development
 
-<p>
+<div align="center">
+
 <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black" />
 <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black" />
-</p>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+
+</div>
 
 ### Web Technologies
 
-<p>
+<div align="center">
+
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-</p>
+
+</div>
 
 ### Tools & Development Environment
 
-<p>
+<div align="center">
+
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-</p>
+
+</div>
 
 ### Databases & Libraries
 
-<p>
+<div align="center">
+
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/Tkinter-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-</p>
+
+</div>
+
+<br>
 
 ---
 
-## 04 / FEATURED PROJECTS
+## 04 / SELECTED PROJECTS
 
-My current public projects focus on software development, mobile applications, and web technologies.
+My public repositories represent my current work in mobile application development and web technologies.
 
 <div align="center">
 
@@ -121,10 +168,20 @@ My current public projects focus on software development, mobile applications, a
 
 ### Project Directory
 
-| Project | Technology | Status | Description |
-| :--- | :--- | :--- | :--- |
-| [Jahan-Music](https://github.com/M-JAHANARA/Jahan-Music) | Kotlin | In Development | Android music player application. |
-| [WEB](https://github.com/M-JAHANARA/WEB) | PHP, JavaScript, HTML, CSS | In Development | Web development and digital products platform. |
+| Project | Technology | Status |
+| :--- | :--- | :--- |
+| [Jahan-Music](https://github.com/M-JAHANARA/Jahan-Music) | Kotlin | In Development |
+| [WEB](https://github.com/M-JAHANARA/WEB) | PHP, JavaScript, HTML, CSS | In Development |
+
+**Jahan-Music**
+
+An Android music player project focused on building a dedicated music application and user experience.
+
+**WEB**
+
+A web development project focused on digital products, web technologies, and practical software solutions.
+
+<br>
 
 ---
 
@@ -148,31 +205,47 @@ An important long-term direction in my development journey is moving beyond appl
 
 These are future development objectives that I intend to pursue through structured learning and practical experimentation.
 
+<br>
+
 ---
 
 ## 06 / GITHUB STATISTICS
 
 <div align="center">
 
-<img
-  width="49%"
-  src="https://github-readme-stats.vercel.app/api?username=M-JAHANARA&show_icons=true&hide_border=true&theme=transparent&title_color=C65A5A&icon_color=C65A5A&text_color=C9D1D9&cache_seconds=21600"
-  alt="GitHub Statistics"
-/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=M-JAHANARA&show_icons=true&hide_border=true&theme=transparent&title_color=C65A5A&icon_color=C65A5A&text_color=C9D1D9&cache_seconds=21600" alt="GitHub Statistics" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-JAHANARA&layout=compact&hide_border=true&theme=transparent&title_color=C65A5A&text_color=C9D1D9" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-JAHANARA&layout=compact&hide_border=true&theme=transparent&title_color=C65A5A&text_color=C9D1D9" alt="Most Used Languages" />
 
-<br/><br/>
+<br><br>
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=M-JAHANARA&theme=transparent&hide_border=true&ring=C65A5A&fire=C65A5A&currStreakLabel=C65A5A" />
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=M-JAHANARA&theme=transparent&hide_border=true&ring=C65A5A&fire=C65A5A&currStreakLabel=C65A5A" alt="GitHub Contribution Streak" />
 
 </div>
+
+<br>
 
 ---
 
 ## 07 / DEVELOPMENT ROADMAP
 
 My long-term roadmap focuses on mobile software engineering and low-level Android development.
+
+```text
+MOBILE SOFTWARE ENGINEERING
+│
+├── Android Application Development       [Completed]
+├── Independent Software Projects         [Completed]
+├── Application Architecture              [Ongoing]
+├── Kotlin / Java / C / C++               [Ongoing]
+├── Linux & Operating System Fundamentals [Ongoing]
+│
+└── ANDROID PLATFORM ENGINEERING
+    │
+    ├── Custom Android ROM Development    [Planned]
+    ├── Linux Kernel Development          [Planned]
+    └── Device-Specific Kernel Porting    [Planned]
+```
 
 - [x] Start Android application development.
 - [x] Build independent software projects.
@@ -183,9 +256,11 @@ My long-term roadmap focuses on mobile software engineering and low-level Androi
 - [ ] Study Linux kernel development.
 - [ ] Explore device-specific kernel development and porting.
 
+<br>
+
 ---
 
-## 08 / CONTACT & LINKS
+## 08 / CONNECT
 
 <div align="center">
 
@@ -194,15 +269,15 @@ My long-term roadmap focuses on mobile software engineering and low-level Androi
 </a>
 
 <a href="https://m-jahanara.github.io/">
-<img src="https://img.shields.io/badge/Personal_Website-Visit-800000?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<img src="https://img.shields.io/badge/Portfolio-Visit-800000?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
-<br/><br/>
+<br><br>
 
-<sub>Software Development · Android Engineering · Continuous Learning</sub>
+<sub>SOFTWARE DEVELOPMENT · ANDROID ENGINEERING · CONTINUOUS LEARNING</sub>
 
-<br/><br/>
+<br><br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:800000,50:350000,100:050505&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:800000,50:350000,100:080808&height=130&section=footer" />
 
 </div>
