@@ -2,50 +2,44 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,45:350000,100:800000&height=230&section=header&text=M-JAHANARA&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%2F%20ANDROID%20DEVELOPMENT&descSize=13&descAlignY=60&animation=fadeIn" />
+<a href="https://m-jahanara.github.io/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:350000,100:800000&height=230&section=header&text=M-JAHANARA&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20ANDROID%20DEVELOPMENT&descSize=14&descAlignY=60&animation=fadeIn">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:350000,100:800000&height=230&section=header&text=M-JAHANARA&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20ANDROID%20DEVELOPMENT&descSize=14&descAlignY=60&animation=fadeIn" alt="M-JAHANARA Software Developer">
+</picture>
+</a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3500&pause=1000&color=C65A5A&center=true&vCenter=true&width=700&lines=Mobile+Application+Development;Android+%7C+Kotlin+%7C+Java;Software+Engineering;Building+Practical+Software+Solutions;Exploring+Android+Platform+Engineering" alt="Typing SVG" />
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3500&pause=1200&color=C65A5A&center=true&vCenter=true&width=700&lines=Mobile+Application+Development;Android+%7C+Kotlin+%7C+Java;Software+Engineering;Exploring+Custom+ROM+Development;Future+Focus%3A+Android+Kernel+Engineering" alt="Development Focus">
+
+<br><br>
 
 </div>
+
+<p align="center">
+  <b>Software Developer · Mobile Application Engineering</b><br>
+  Building practical software through engineering, experimentation and continuous improvement.
+</p>
 
 <br>
 
 <div align="center">
-
-**Software Developer · Mobile Application Engineering**
-
-I build software, explore system architecture, and turn technical ideas into practical implementations.
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:350000,100:800000&height=3">
 </div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:151515,100:260000&height=48&text=01%20%2F%20ENGINEERING%20PROFILE&fontSize=19&fontColor=ffffff&fontAlign=5">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:eeeeee,100:e5dada&height=48&text=01%20%2F%20ENGINEERING%20PROFILE&fontSize=19&fontColor=500000&fontAlign=5" alt="01 Engineering Profile">
+</picture>
 
 <br>
-
----
-
-## 01 / ENGINEERING PROFILE
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:171717,100:260909&height=3&section=header" />
-
-</div>
 
 Hello, I'm **M.JAHANARA**, a software developer focused on mobile application development, Android technologies, and software engineering.
 
 My approach to development is based on understanding how systems work, designing practical solutions, and building software through continuous experimentation and technical improvement.
 
 I am particularly interested in the Android ecosystem, from application-level development to the underlying architecture of mobile operating systems.
-
-### `whoami`
-
-```text
-Name       : M.JAHANARA
-Role       : Software Developer
-Focus      : Mobile Application Development
-Ecosystem  : Android / Linux / Software Engineering
-Languages  : Kotlin / Java / Python / C / C++
-Interests  : System Architecture / Platform Engineering
-```
 
 ### Areas of Interest
 
@@ -58,13 +52,20 @@ Interests  : System Architecture / Platform Engineering
 
 <br>
 
----
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:350000,100:800000&height=2">
+</div>
 
-## 02 / CURRENT DEVELOPMENT
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:151515,100:260000&height=48&text=02%20%2F%20CURRENT%20DEVELOPMENT&fontSize=19&fontColor=ffffff&fontAlign=5">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:eeeeee,100:e5dada&height=48&text=02%20%2F%20CURRENT%20DEVELOPMENT&fontSize=19&fontColor=500000&fontAlign=5" alt="02 Current Development">
+</picture>
+
+<br>
 
 My current development activities are primarily focused on building mobile applications and improving my understanding of the Android development ecosystem.
 
-| Engineering Area | Current Focus |
+| Area | Focus |
 | :--- | :--- |
 | Android Development | Native application development |
 | Programming | Kotlin, Java, Python |
@@ -82,11 +83,16 @@ My current development activities are primarily focused on building mobile appli
 
 <br>
 
----
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:350000,100:800000&height=2">
+</div>
 
-## 03 / TECHNOLOGY & TOOLKIT
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:151515,100:260000&height=48&text=03%20%2F%20TECHNOLOGY%20STACK&fontSize=19&fontColor=ffffff&fontAlign=5">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:eeeeee,100:e5dada&height=48&text=03%20%2F%20TECHNOLOGY%20STACK&fontSize=19&fontColor=500000&fontAlign=5" alt="03 Technology Stack">
+</picture>
 
-Technologies and tools used across my development projects and learning activities.
+<br>
 
 ### Programming Languages
 
@@ -108,7 +114,6 @@ Technologies and tools used across my development projects and learning activiti
 
 <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black" />
 <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black" />
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
 
 </div>
 
@@ -148,11 +153,18 @@ Technologies and tools used across my development projects and learning activiti
 
 <br>
 
----
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:350000,100:800000&height=2">
+</div>
 
-## 04 / SELECTED PROJECTS
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:151515,100:260000&height=48&text=04%20%2F%20FEATURED%20PROJECTS&fontSize=19&fontColor=ffffff&fontAlign=5">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:eeeeee,100:e5dada&height=48&text=04%20%2F%20FEATURED%20PROJECTS&fontSize=19&fontColor=500000&fontAlign=5" alt="04 Featured Projects">
+</picture>
 
-My public repositories represent my current work in mobile application development and web technologies.
+<br>
+
+My current public projects focus on software development, mobile applications, and web technologies.
 
 <div align="center">
 
@@ -168,24 +180,23 @@ My public repositories represent my current work in mobile application developme
 
 ### Project Directory
 
-| Project | Technology | Status |
-| :--- | :--- | :--- |
-| [Jahan-Music](https://github.com/M-JAHANARA/Jahan-Music) | Kotlin | In Development |
-| [WEB](https://github.com/M-JAHANARA/WEB) | PHP, JavaScript, HTML, CSS | In Development |
-
-**Jahan-Music**
-
-An Android music player project focused on building a dedicated music application and user experience.
-
-**WEB**
-
-A web development project focused on digital products, web technologies, and practical software solutions.
+| Project | Technology | Status | Description |
+| :--- | :--- | :--- | :--- |
+| [Jahan-Music](https://github.com/M-JAHANARA/Jahan-Music) | Kotlin | In Development | Android music player application. |
+| [WEB](https://github.com/M-JAHANARA/WEB) | PHP, JavaScript, HTML, CSS | In Development | Web development and digital products platform. |
 
 <br>
 
----
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:350000,100:800000&height=2">
+</div>
 
-## 05 / ANDROID PLATFORM ENGINEERING
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:151515,100:260000&height=48&text=05%20%2F%20ANDROID%20PLATFORM%20ENGINEERING&fontSize=18&fontColor=ffffff&fontAlign=5">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:eeeeee,100:e5dada&height=48&text=05%20%2F%20ANDROID%20PLATFORM%20ENGINEERING&fontSize=18&fontColor=500000&fontAlign=5" alt="05 Android Platform Engineering">
+</picture>
+
+<br>
 
 An important long-term direction in my development journey is moving beyond application development toward understanding and modifying the Android platform itself.
 
@@ -207,45 +218,47 @@ These are future development objectives that I intend to pursue through structur
 
 <br>
 
----
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:350000,100:800000&height=2">
+</div>
 
-## 06 / GITHUB STATISTICS
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:151515,100:260000&height=48&text=06%20%2F%20GITHUB%20STATISTICS&fontSize=19&fontColor=ffffff&fontAlign=5">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:eeeeee,100:e5dada&height=48&text=06%20%2F%20GITHUB%20STATISTICS&fontSize=19&fontColor=500000&fontAlign=5" alt="06 GitHub Statistics">
+</picture>
+
+<br>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=M-JAHANARA&show_icons=true&hide_border=true&theme=transparent&title_color=C65A5A&icon_color=C65A5A&text_color=C9D1D9&cache_seconds=21600" alt="GitHub Statistics" />
+<img
+ width="49%"
+ src="https://github-readme-stats.vercel.app/api?username=M-JAHANARA&show_icons=true&hide_border=true&theme=transparent&title_color=C65A5A&icon_color=C65A5A&text_color=C9D1D9&cache_seconds=21600"
+ alt="GitHub Statistics"
+/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-JAHANARA&layout=compact&hide_border=true&theme=transparent&title_color=C65A5A&text_color=C9D1D9" alt="Most Used Languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-JAHANARA&layout=compact&hide_border=true&theme=transparent&title_color=C65A5A&text_color=C9D1D9" alt="Top Languages" />
 
 <br><br>
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=M-JAHANARA&theme=transparent&hide_border=true&ring=C65A5A&fire=C65A5A&currStreakLabel=C65A5A" alt="GitHub Contribution Streak" />
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=M-JAHANARA&theme=transparent&hide_border=true&ring=C65A5A&fire=C65A5A&currStreakLabel=C65A5A" alt="GitHub Streak" />
 
 </div>
 
 <br>
 
----
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:350000,100:800000&height=2">
+</div>
 
-## 07 / DEVELOPMENT ROADMAP
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:151515,100:260000&height=48&text=07%20%2F%20DEVELOPMENT%20ROADMAP&fontSize=19&fontColor=ffffff&fontAlign=5">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:eeeeee,100:e5dada&height=48&text=07%20%2F%20DEVELOPMENT%20ROADMAP&fontSize=19&fontColor=500000&fontAlign=5" alt="07 Development Roadmap">
+</picture>
+
+<br>
 
 My long-term roadmap focuses on mobile software engineering and low-level Android development.
-
-```text
-MOBILE SOFTWARE ENGINEERING
-│
-├── Android Application Development       [Completed]
-├── Independent Software Projects         [Completed]
-├── Application Architecture              [Ongoing]
-├── Kotlin / Java / C / C++               [Ongoing]
-├── Linux & Operating System Fundamentals [Ongoing]
-│
-└── ANDROID PLATFORM ENGINEERING
-    │
-    ├── Custom Android ROM Development    [Planned]
-    ├── Linux Kernel Development          [Planned]
-    └── Device-Specific Kernel Porting    [Planned]
-```
 
 - [x] Start Android application development.
 - [x] Build independent software projects.
@@ -258,9 +271,16 @@ MOBILE SOFTWARE ENGINEERING
 
 <br>
 
----
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:350000,100:800000&height=2">
+</div>
 
-## 08 / CONNECT
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:151515,100:260000&height=48&text=08%20%2F%20CONTACT%20%26%20LINKS&fontSize=19&fontColor=ffffff&fontAlign=5">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:eeeeee,100:e5dada&height=48&text=08%20%2F%20CONTACT%20%26%20LINKS&fontSize=19&fontColor=500000&fontAlign=5" alt="08 Contact and Links">
+</picture>
+
+<br>
 
 <div align="center">
 
@@ -269,15 +289,15 @@ MOBILE SOFTWARE ENGINEERING
 </a>
 
 <a href="https://m-jahanara.github.io/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-800000?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<img src="https://img.shields.io/badge/Personal_Website-Visit-800000?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
 <br><br>
 
-<sub>SOFTWARE DEVELOPMENT · ANDROID ENGINEERING · CONTINUOUS LEARNING</sub>
+<sub>Software Development · Android Engineering · Continuous Learning</sub>
 
 <br><br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:800000,50:350000,100:080808&height=130&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:800000,50:350000,100:050505&height=140&section=footer" />
 
 </div>
