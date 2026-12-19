@@ -176,11 +176,11 @@ These are future development objectives that I intend to pursue through structur
  alt="GitHub Statistics"
 />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-JAHANARA&layout=compact&hide_border=true&theme=transparent&title_color=C65A5A&text_color=C9D1D9" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-JAHANARA&layout=compact&hide_border=true&theme=transparent&title_color=C65A5A&text_color=C9D1D9&cache_seconds=21600" />
 
 <br><br>
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=M-JAHANARA&theme=transparent&hide_border=true&ring=C65A5A&fire=C65A5A&currStreakLabel=C65A5A" />
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=M-JAHANARA&theme=transparent&hide_border=true&ring=C65A5A&fire=C65A5A&currStreakLabel=C65A5A&cache_seconds=21600" />
 
 </div>
 
